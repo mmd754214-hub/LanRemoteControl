@@ -15,6 +15,16 @@ Download and install the latest pre-built Android APK directly on both phones (A
 - **Direct APK Download:** [LanRemoteControl-debug.apk](https://github.com/mmd754214-hub/LanRemoteControl/releases/download/latest-apk/LanRemoteControl-debug.apk)
 - **GitHub Releases Page:** [latest-apk](https://github.com/mmd754214-hub/LanRemoteControl/releases/tag/latest-apk)
 
+## PC Browser Controller (Control Phone from PC)
+
+No installation required on PC — download the single offline HTML file and open it in Chrome, Edge, or Firefox:
+
+- **Direct PC Controller Download:** [pc-controller.html](https://github.com/mmd754214-hub/LanRemoteControl/releases/download/latest-apk/pc-controller.html)
+
+1. On your phone, start **Host Mode** and note the **IP**, **Port (`8765`)**, and **6-digit PIN**.
+2. On your PC (same Wi-Fi, or Tailscale `100.x.x.x`), double-click `pc-controller.html`, enter IP / Port / PIN, and click **Connect**.
+3. Use mouse **click** (tap), **hold** (long press), **drag** (swipe), **scroll wheel**, and **Back (Esc) / Home / Recents** buttons.
+
 ---
 
 ## Project Structure

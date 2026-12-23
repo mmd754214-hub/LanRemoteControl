@@ -47,5 +47,7 @@ jobs:
           tag_name: latest-apk
           make_latest: true
           name: "LAN Remote Control APK (Latest)"
-          body: "Automatically built Android APK for LAN Remote Control (Offline/LAN + Tailscale, Min SDK 26)."
-          files: LanRemoteControl-debug.apk
+          body: "Automatically built Android APK and offline PC browser controller for LAN Remote Control (Offline/LAN + Tailscale, Min SDK 26)."
+          files: |
+            LanRemoteControl-debug.apk
+            pc-controller.html
