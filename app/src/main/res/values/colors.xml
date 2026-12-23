@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="status_success">#16A34A</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_danger">#DC2626</color>
+    <color name="status_danger_text">#FFFFFF</color>
+    <color name="surface_card_stroke">#3364748B</color>
+    <color name="pin_box_bg">#1A2563EB</color>
+    <color name="controller_bg">#000000</color>
+    <color name="controller_overlay_bg">#99000000</color>
+    <color name="controller_text">#FFFFFF</color>
+    <color name="controller_text_muted">#CCFFFFFF</color>
+</resources>

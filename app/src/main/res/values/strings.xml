@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LAN Remote Control</string>
+    <string name="app_subtitle">Offline LAN / Tailscale Remote Control</string>
+
+    <string name="mode_host">Host Mode</string>
+    <string name="mode_controller">Controller Mode</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">LAN Remote Touch Control</string>
+    <string name="accessibility_service_description">Executes remote tap, swipe, and navigation gestures received over your local Wi-Fi or Tailscale network after 6-digit PIN authentication. Does not read screen text or send data to any cloud server.</string>
+    <string name="accessibility_section_title">Touch Control (Accessibility)</string>
+    <string name="accessibility_enabled">Enabled — Ready for remote taps &amp; swipes</string>
+    <string name="accessibility_disabled">Disabled — Screen sharing works, touch control requires enabling</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="btn_manage_accessibility">Accessibility Settings</string>
+
+    <!-- Network & Host Mode -->
+    <string name="network_section_title">Host Network Address</string>
+    <string name="label_lan_ip">Wi-Fi / LAN IP</string>
+    <string name="label_tailscale_ip">Tailscale IP</string>
+    <string name="ip_unavailable">Unavailable</string>
+    <string name="ip_not_detected">Not detected</string>
+    <string name="btn_refresh_ip">Refresh IPs</string>
+    <string name="hint_host_port">Port (default 8765)</string>
+
+    <string name="session_section_title">Host Session &amp; PIN</string>
+    <string name="label_pin">6-Digit Session PIN</string>
+    <string name="pin_placeholder">------</string>
+    <string name="btn_regenerate_pin">New PIN</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_waiting">Waiting for controller…</string>
+    <string name="btn_start_host">Start Host Mode</string>
+    <string name="btn_stop_sharing">Stop Sharing</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Host Screen Sharing</string>
+    <string name="notification_channel_description">Shows live status and a quick Stop Sharing button while hosting remote control.</string>
+    <string name="notification_title">LAN Remote Control — Sharing</string>
+
+    <!-- Controller Mode -->
+    <string name="controller_section_title">Connect to Host Device</string>
+    <string name="hint_controller_ip">Host IP (e.g. 192.168.1.42 or 100.x.x.x)</string>
+    <string name="hint_controller_port">Port</string>
+    <string name="hint_controller_pin">6-digit PIN</string>
+    <string name="btn_connect">Connect to Host</string>
+
+    <!-- Controller Activity -->
+    <string name="remote_screen_cd">Remote device screen</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_authenticating">Authenticating…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_waiting_frame">Authenticated — waiting for screen frame…</string>
+    <string name="btn_nav_back">Back</string>
+    <string name="btn_nav_home">Home</string>
+    <string name="btn_nav_recents">Recents</string>
+    <string name="btn_disconnect">Disconnect</string>
+
+    <!-- Validation / Dialogs -->
+    <string name="error_invalid_port">Enter a valid port (1024–65535)</string>
+    <string name="error_invalid_controller_port">Enter a valid port (1–65535)</string>
+    <string name="error_empty_ip">Enter the Host device IP address</string>
+    <string name="error_invalid_pin">Enter the exact 6-digit numeric PIN</string>
+    <string name="default_port">8765</string>
+</resources>
